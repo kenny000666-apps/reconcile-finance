@@ -1,4 +1,4 @@
-fastapi==0.115.6
+fastapi==0.168.5
 uvicorn[standard]==0.58.0
 psycopg2-binary==2.9.13
 beanquery==0.2.0
